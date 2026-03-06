@@ -1,0 +1,71 @@
+@import './styles/globals.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #FAF8F4;
+  }
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    font-weight: 300;
+    color: #1C1C1C;
+    background-color: #FAF8F4;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  /* Urdu RTL mode */
+  html[dir="rtl"] body {
+    font-family: 'Noto Nastaliq Urdu', serif;
+  }
+}
+
+@layer utilities {
+  .font-amiri {
+    font-family: 'Amiri', serif;
+  }
+  /* Section spacing */
+  .section-py {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+  @media (max-width: 768px) {
+    .section-py {
+      padding-top: 64px;
+      padding-bottom: 64px;
+    }
+  }
+  /* Gold accent line */
+  .gold-line {
+    display: block;
+    width: 60px;
+    height: 1px;
+    background-color: #E5AE65;
+  }
+  /* Section label */
+  .section-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #E5AE65;
+  }
+  /* Card hover gold border */
+  .card-hover {
+    transition: box-shadow 0.3s var(--ease-editorial),
+                border-left-color 0.3s var(--ease-editorial);
+  }
+  .card-hover:hover {
+    box-shadow: var(--shadow-hover);
+    border-left: 2px solid #E5AE65;
+  }
+  /* Language fade */
+  .lang-fade {
+    transition: opacity 0.3s ease;
+  }
+}

@@ -1,0 +1,36 @@
+:root {
+  --color-base:       #FAF8F4;
+  --color-white:      #FFFFFF;
+  --color-panel:      #F2EDE4;
+  --color-green:      #16663E;
+  --color-forest:     #0d3d25;
+  --color-gold:       #E5AE65;
+  --color-gold-muted: #F5EDD8;
+  --color-text:       #1C1C1C;
+  --color-mid:        #6B6B6B;
+  --color-border:     #E2DDD6;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+  --font-arabic:  'Noto Nastaliq Urdu', serif;
+  --font-amiri:   'Amiri', serif;
+
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  16px;
+  --space-4:  24px;
+  --space-5:  32px;
+  --space-6:  48px;
+  --space-7:  64px;
+  --space-8:  96px;
+  --space-9:  120px;
+
+  --max-width: 1200px;
+  --radius:    2px;
+
+  --shadow-card:  0 2px 24px rgba(0,0,0,0.05);
+  --shadow-hover: 0 8px 40px rgba(0,0,0,0.10);
+  --shadow-nav:   0 2px 16px rgba(0,0,0,0.06);
+
+  --ease-editorial: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
